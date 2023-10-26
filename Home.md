@@ -1,1 +1,2 @@
-Welcome to the lab1 wiki!
+[使い方]
+
